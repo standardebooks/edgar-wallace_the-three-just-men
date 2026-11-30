@@ -60,7 +60,7 @@
 		<link href="https://en.wikipedia.org/wiki/Edgar_Wallace" refines="#author" rel="schema:sameAs"/>
 		<link href="https://id.loc.gov/authorities/names/n80034938.html" refines="#author" rel="schema:sameAs"/>
 		<meta property="role" refines="#author" scheme="marc:relators">aut</meta>
-		<dc:contributor id="artist">Hercules Brabazon Brabazon,</dc:contributor>
+		<dc:contributor id="artist">Hercules Brabazon Brabazon</dc:contributor>
 		<meta property="file-as" refines="#artist">Brabazon, Hercules Brabazon</meta>
 		<link href="https://en.wikipedia.org/wiki/Hercules_Brabazon_Brabazon" refines="#artist" rel="schema:sameAs"/>
 		<link href="https://id.loc.gov/authorities/names/n50043170.html" refines="#artist" rel="schema:sameAs"/>
